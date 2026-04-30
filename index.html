@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kampala University</title>
+
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 20px;
+            text-align: center;
+        }
+
+        #t01 {
+            background-color: lightblue;
+        }
+    </style>
+</head>
+
+<body style="background-color: red;">
+
+<table id="t01" style="width:100%">
+<tr>
+    <th><input type="text" placeholder="Name"></th>
+    <th><input type="text" placeholder="Subject"></th>
+    <th><input type="date"></th>
+</tr>
+</table>
+
+<form action="/action_page.php">
+
+<label for="fname">Firstname</label>
+<input type="text" name="fname" id="fname"><br>
+
+<label for="mname">Middlename</label>
+<input type="text" id="mname" name="mname"><br>
+
+<label for="lname">Lastname</label>
+<input type="text" id="lname" name="lname"><br>
+
+<input type="radio" id="gender1" name="gender" value="female">
+<label for="gender1">Female</label><br>
+
+<input type="radio" id="gender2" name="gender" value="male">
+<label for="gender2">Male</label><br>
+
+<p>Course Selection</p>
+
+<input type="checkbox" id="course1" name="course1" value="Bachelor of Computer Science">
+<label for="course1">Bachelor of Computer Science</label><br>
+
+<input type="checkbox" id="course2" name="course2" value="Bachelor of Information Technology">
+<label for="course2">Bachelor of Information Technology</label><br>
+
+<input type="checkbox" id="course3" name="course3" value="Bachelor of Medical Laboratory">
+<label for="course3">Bachelor of Medical Laboratory</label><br>
+
+<input type="checkbox" id="course4" name="course4" value="Bachelor of Medicine">
+<label for="course4">Bachelor of Medicine</label><br>
+
+</form>
+
+</body>
+</html>
